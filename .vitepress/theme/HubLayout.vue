@@ -13,6 +13,7 @@ type Filter = 'all' | ProjectKind
 const filters: { id: Filter; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'desktop', label: 'Desktop apps' },
+  { id: 'console', label: 'Switch 2' },
   { id: 'cli', label: 'CLI tools' },
   { id: 'plugin', label: 'Plugins' },
   { id: 'extension', label: 'Extensions' },
@@ -24,6 +25,7 @@ const counts = computed(() => ({
   all: projects.length,
   cli: projects.filter((p) => p.kinds.includes('cli')).length,
   desktop: projects.filter((p) => p.kinds.includes('desktop')).length,
+  console: projects.filter((p) => p.kinds.includes('console')).length,
   plugin: projects.filter((p) => p.kinds.includes('plugin')).length,
   extension: projects.filter((p) => p.kinds.includes('extension')).length,
 }))
@@ -34,7 +36,9 @@ const visible = computed(() =>
 
 const desktopApps = projects.filter((p) => p.kinds.includes('desktop') && p.screenshot)
 
-const otherShots = projects.filter((p) => p.screenshot && !p.kinds.includes('cli') && !p.kinds.includes('desktop'))
+const otherShots = projects.filter((p) => p.screenshot && (p.kinds.includes('plugin') || p.kinds.includes('extension')))
+
+const consoleApps = projects.filter((p) => p.kinds.includes('console') && p.screenshot)
 
 const cliTools = projects.filter((p) => p.kinds.every((k) => k === 'cli'))
 
@@ -93,12 +97,12 @@ const contract = [
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <h1 class="hero-title">Software for the terminal and the desktop.</h1>
+          <h1 class="hero-title">Software for the terminal, the desktop, and Switch 2.</h1>
           <p class="hero-lead">
             Hajware is the label I publish my software under. I'm David Weng: I build
             agent-friendly command-line tools that share one contract, native desktop apps for
-            macOS, Windows, and Linux, a Steam Deck plugin, and a browser extension. All of it is
-            open source.
+            macOS, Windows, and Linux, software for Nintendo Switch 2, a Steam Deck plugin, and a
+            browser extension. All of it is open source.
           </p>
           <div class="hero-actions">
             <VPButton tag="a" size="big" theme="brand" text="Browse the index" href="#index" />
@@ -260,6 +264,43 @@ const contract = [
               </span>
               <VPLink class="shot-link" :href="app.website ?? app.overview" :no-icon="true">
                 Visit site <HubIcon name="arrow-up-right" />
+              </VPLink>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section v-if="consoleApps.length" class="apps" aria-labelledby="console-shots-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="console-shots-title">Switch 2</h2>
+          <p>Apps and ports for Nintendo Switch 2 consoles running kaiHEN.</p>
+        </div>
+        <div class="shots">
+          <figure v-for="app in consoleApps" :key="app.slug" class="shot">
+            <VPLink class="shot-stage" :href="app.github" :no-icon="true" :aria-label="`${app.name} on GitHub`">
+              <img
+                class="shot-image"
+                :src="asset(app.screenshot!.src)"
+                :alt="app.name"
+                :width="app.screenshot!.width"
+                :height="app.screenshot!.height"
+                loading="lazy"
+                decoding="async"
+              />
+            </VPLink>
+            <figcaption class="shot-caption">
+              <img class="shot-icon" :src="asset(app.iconSrc)" alt="" width="28" height="28" loading="lazy" />
+              <span class="shot-text">
+                <span class="shot-name">{{ app.name }}</span>
+                <span class="shot-desc">{{ app.description }}</span>
+                <span v-if="app.stack" class="stack" :aria-label="`Built with ${app.stack.join(', ')}`">
+                  <span v-for="tech in app.stack" :key="tech" class="stack-tag">{{ tech }}</span>
+                </span>
+              </span>
+              <VPLink class="shot-link" :href="app.github" :no-icon="true">
+                GitHub <HubIcon name="arrow-up-right" />
               </VPLink>
             </figcaption>
           </figure>

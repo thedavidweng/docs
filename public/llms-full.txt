@@ -1,6 +1,6 @@
 # Hajware (Full Reference)
 
-> Hajware is David Weng's software label. Agent-friendly CLI tools, desktop apps, a Steam Deck plugin, a browser extension, and a personal finance backend. All open-source, all single-binary where possible.
+> Hajware is David Weng's software label. Agent-friendly CLI tools, desktop apps, Nintendo Switch 2 software, a Steam Deck plugin, a browser extension, and a personal finance backend. All open-source, all single-binary where possible.
 
 ## Projects
 
@@ -166,6 +166,56 @@ Browser extension that copies an ADP Workforce Now schedule into a Google Calend
 - Scope: Google calendar.app.created only. It cannot read or change any other calendar. Past shifts are not rewritten.
 - Privacy: no servers and no analytics. The extension uses the existing ADP session and never asks for the ADP password. Disconnect revokes Google access and erases local data.
 - License: MIT
+
+## Switch 2
+
+### Warthog for Switch 2
+Native port of Halo: Combat Evolved to Nintendo Switch 2, based on ChupathingyCE and Warthog, running under kaiHEN.
+- GitHub: https://github.com/thedavidweng/warthog-switch2
+- Docs: https://github.com/thedavidweng/warthog-switch2#readme
+- Platforms: Nintendo Switch 2 (kaiHEN)
+- Built with: C
+- License: GPL-3.0
+- Status: Pre-release. Host tests, packaging, and artifact audit are in the repository; hardware verification on a real Switch 2 is pending.
+- Note: You need your own copy of Halo. No game files are included. The GitHub homepage field points at the upstream Chupathingy site, not a Hajware product page.
+
+### KaiBench
+Offline, controller-first performance benchmark and hardware diagnostics for Switch 2 consoles running kaiHEN. Measures CPU, memory, and GPU, and saves each run as JSON.
+- GitHub: https://github.com/thedavidweng/KaiBench
+- Docs: https://github.com/thedavidweng/KaiBench#readme
+- Platforms: Nintendo Switch 2 (kaiHEN)
+- Built with: C++
+- License: MIT
+- Status: Experimental. Host tests and NRO cross-compilation are verified; real Switch 2 console qualification is pending.
+
+### wiliwili-plus
+An enhanced fork of xfangfang/wiliwili (the third-party Bilibili client). Adds smoother danmaku, multi-CDN acceleration, and Nintendo Switch 2 and Xbox/Windows UWP builds.
+- GitHub: https://github.com/thedavidweng/wiliwili-plus
+- Docs: https://github.com/thedavidweng/wiliwili-plus#readme
+- Platforms: Nintendo Switch 2 (kaiHEN), Xbox, Windows UWP
+- Built with: C++ and Borealis
+- License: GPL-3.0
+- Install: Switch 2 builds from GitHub Releases or Actions; place `wiliwili-NS2.nro` on the SD card and launch it under kaiHEN.
+
+### KaiUpdater
+A homebrew update manager for Switch 2 consoles running kaiHEN. Discovers installed .nro files, matches them to a reviewed catalog, and applies verified updates.
+- GitHub: https://github.com/thedavidweng/KaiUpdater
+- Docs: https://github.com/thedavidweng/KaiUpdater#readme
+- Platforms: Nintendo Switch 2 (kaiHEN)
+- Built with: C++
+- License: MIT
+- Status: Experimental. No release has been published yet; build the NRO yourself. Physical Switch 2 console acceptance is pending.
+- Safety: Downloads are SHA-256 checked and applied through a recoverable file transaction. kaiHEN, hbmenu, plugins, and system files are read-only; KaiUpdater does not update itself.
+
+### KaiLocale
+A native system language switcher for Switch 2 consoles running kaiHEN. Inspect the current language and apply a change after confirmation.
+- GitHub: https://github.com/thedavidweng/kailocale
+- Docs: https://github.com/thedavidweng/kailocale#readme
+- Platforms: Nintendo Switch 2 (kaiHEN)
+- Built with: C++
+- License: MIT
+- Status: Experimental. Verified on firmware 23.0.1 with kaiHEN 20261117.1.
+- Safety: Works offline, installs no background services, and only updates the confirmed system language. It does not modify region, account, firmware, or save data.
 
 ## Documentation Pages
 

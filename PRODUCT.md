@@ -14,16 +14,17 @@ web
 
 ## Product Purpose
 
-A single home for David Weng's open-source software: agent-friendly CLI tools, a local-first personal finance backend, and native desktop apps. The hub routes each visitor to the right project; the docs half of the site hosts each CLI's documentation, synced from the project repositories. Success: a visitor understands the range in one screen and reaches the project they need in one click, and the whole thing reads as shipped product, not a hobby page.
+A single home for David Weng's open-source software: agent-friendly CLI tools, a local-first personal finance backend, native desktop apps, and Nintendo Switch 2 software. The hub routes each visitor to the right project; the docs half of the site hosts each CLI's documentation, synced from the project repositories. Success: a visitor understands the range in one screen and reaches the project they need in one click, and the whole thing reads as shipped product, not a hobby page.
 
 ## Positioning
 
-One maker, a coherent body of tools: every CLI shares the same contract (stable JSON output, safety gates, single binary, Homebrew), and the desktop apps are native, local, and private. The consistency across projects is the claim; a collection of unrelated repos cannot make it.
+One maker, a coherent body of tools: every CLI shares the same contract (stable JSON output, safety gates, single binary, Homebrew), the desktop apps are native, local, and private, and the Switch 2 projects are homebrew for consoles running kaiHEN. The consistency across projects is the claim; a collection of unrelated repos cannot make it.
 
 ## Operating Context
 
 - Docs are synced from each CLI repository (`pnpm sync-docs`) into VitePress; sidebars live in `.vitepress/config.ts`. Fast client-side navigation between docs pages is a requirement (a reason VitePress is kept over Starlight).
-- Desktop apps (OpenKara, Sukiru, Apple Say, SDF Flash GUI, tg-drive, Vapourfly, OpenLoop), DeckPad, and ADP Shifts have their own landing pages; the hub links to them. A desktop app may also ship a command-line interface; that does not make it a CLI tool in the index.
+- Desktop apps (OpenKara, Sukiru, Apple Say, SDF Flash GUI, tg-drive, Vapourfly, OpenLoop, Rainforest), DeckPad, and ADP Shifts have their own landing pages; the hub links to them. A desktop app may also ship a command-line interface; that does not make it a CLI tool in the index.
+- Switch 2 projects (Warthog for Switch 2, KaiBench, wiliwili-plus, KaiUpdater, KaiLocale) do not have `*.blahaj.uk` product sites; the hub lists them and links to GitHub.
 - Machine-readable endpoints (`llms.txt`, `llms-full.txt`, sitemap, money `agent.json`) are part of the product for agent users.
 
 ## Capabilities and Constraints

@@ -249,7 +249,7 @@ const basePath = (path: string) => `${siteBase}${path.replace(/^\//, '')}`
 
 export default defineConfig({
   title: 'Hajware',
-  description: 'Hajware is David Weng\'s software label: agent-friendly CLI tools, desktop apps, and a personal finance backend.',
+  description: 'Hajware is David Weng\'s software label: agent-friendly CLI tools, desktop apps, Nintendo Switch 2 software, and a personal finance backend.',
   base: siteBase,
   srcExclude: ['**/README.md', 'PRODUCT.md', 'DESIGN.md', '.impeccable/**'],
   ignoreDeadLinks: true,
@@ -264,12 +264,12 @@ export default defineConfig({
   head: [
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Hajware' }],
-    ['meta', { property: 'og:description', content: 'Agent-friendly CLI tools, desktop apps, and a personal finance backend.' }],
+    ['meta', { property: 'og:description', content: 'Agent-friendly CLI tools, desktop apps, Nintendo Switch 2 software, and a personal finance backend.' }],
     ['meta', { property: 'og:url', content: siteUrl }],
     ['meta', { property: 'og:site_name', content: 'Hajware' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
     ['meta', { name: 'twitter:title', content: 'Hajware' }],
-    ['meta', { name: 'twitter:description', content: 'Agent-friendly CLI tools, desktop apps, and a personal finance backend.' }],
+    ['meta', { name: 'twitter:description', content: 'Agent-friendly CLI tools, desktop apps, Nintendo Switch 2 software, and a personal finance backend.' }],
     ['link', { rel: 'sitemap', type: 'application/xml', href: `${siteUrl}/sitemap.xml` }],
     ['link', { rel: 'alternate', type: 'text/plain', href: `${siteUrl}/llms.txt`, title: 'LLMs.txt' }],
     ['script', { type: 'application/ld+json' }, JSON.stringify({
@@ -278,7 +278,7 @@ export default defineConfig({
       name: 'Hajware',
       alternateName: 'Hajware by David Weng',
       url: siteUrl,
-      description: 'Hajware is David Weng\'s software label: agent-friendly CLI tools, desktop apps, and a personal finance backend.',
+      description: 'Hajware is David Weng\'s software label: agent-friendly CLI tools, desktop apps, Nintendo Switch 2 software, and a personal finance backend.',
       inLanguage: 'en',
       author: {
         '@type': 'Person',
