@@ -1,12 +1,5 @@
 name: Workflow lint
 
-# Owner-wide jactionlint adoption: https://github.com/thedavidweng/thedavidweng/issues/17
-#
-# Standalone on purpose: the repo has no mise.toml and this job must be
-# present on every pull request, so it is decoupled from `ci.yml` (Knip)
-# and `deploy.yml`. Read-only: checkout + lint only — no Node install, no
-# Pages artifact upload and no mirror token is touched here.
-
 on:
   pull_request:
   push:
