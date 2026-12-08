@@ -11,7 +11,6 @@ const playing = ref(false)
 
 <template>
   <section id="intro-video" class="money-intro-video" aria-labelledby="intro-video-heading">
-    <p class="money-section-label">Introduction</p>
     <h2 id="intro-video-heading">See money in action</h2>
     <p class="money-intro-video-lede">
       A product introduction: what money does, how the CLI fits in, and how JSON contracts work for external agents.

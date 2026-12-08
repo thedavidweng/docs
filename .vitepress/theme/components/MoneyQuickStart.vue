@@ -1,6 +1,6 @@
 <template>
   <div>
-    <p class="money-section-label">Quick start paths</p>
+    <h2 class="money-section-heading">Quick start</h2>
     <div class="money-quickstart">
       <article class="money-qs-card">
         <div class="money-qs-head">
