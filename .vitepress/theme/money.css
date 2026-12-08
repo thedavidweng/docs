@@ -181,6 +181,14 @@
   }
 }
 
+/* Quick-start and doc cards keep a dark surface in both themes, so their text
+   uses the dark-theme colors; in light mode the titles were dark on dark. */
+.money-qs-card,
+.money-doc-card {
+  --vp-c-text-1: #eef1ee;
+  --vp-c-text-2: #a3b0a3;
+}
+
 .money-qs-card {
   background: var(--money-surface);
   border: 1px solid var(--money-border);
@@ -203,6 +211,7 @@
 
 .money-qs-title {
   margin: 0 0 0.35rem;
+  color: var(--vp-c-text-1);
   font-size: 1.025rem;
   font-weight: 600;
 }
@@ -221,6 +230,7 @@
 
 .money-qs-code pre {
   margin: 0;
+  color: var(--money-term-text);
   padding: 1rem 1.2rem;
   font-family: var(--vp-font-family-mono);
   font-size: 0.78rem;
@@ -241,10 +251,6 @@
   margin: 0 auto;
   padding: 8px 24px 56px;
   text-align: center;
-}
-
-.money-intro-video .money-section-label {
-  padding: 0 0 1rem;
 }
 
 .money-intro-video h2 {
@@ -417,13 +423,6 @@
   color: var(--vp-c-text-1);
 }
 
-.money-doc-card-name {
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.825rem;
-  color: var(--vp-c-brand-1);
-  font-weight: 500;
-}
-
 .money-doc-card-title {
   font-size: 1rem;
   font-weight: 600;
@@ -442,14 +441,12 @@
   color: #7c887d;
 }
 
-.money-section-label {
+.money-section-heading {
   max-width: 1152px;
   margin: 0 auto;
   padding: 0 24px 1rem;
-  font-family: var(--vp-font-family-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--money-green);
+  font-size: clamp(1.5rem, 2vw + 1rem, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
 }
