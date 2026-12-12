@@ -113,6 +113,26 @@ const projectDetails = [
     ],
   },
   {
+    slug: 'beli-cli',
+    name: 'beli-cli',
+    description: 'Local, agent-friendly command-line tool for Beli.',
+    github: 'https://github.com/thedavidweng/beli-cli',
+    overview: 'Search and discover venues, inspect ratings and recommended dishes, manage rankings, bookmarks, notes, visits, photos, guides, lists, social graph, feeds, notifications, and reservations, export your Beli history with full-resolution photos, and use Google Maps migration helpers.',
+    features: [
+      'Full Beli app surface — search, discovery, rankings, bookmarks, notes, visits, photos, guides, lists, social, feeds, notifications, reservations',
+      'Standardized JSON envelope via --json and --pretty, typed error codes, predictable exit codes',
+      'Safety gates — --read-only, --dry-run, --confirm on remote writes and deletes',
+      'Local JSONL mutation audit log (beli audit list)',
+      'Full export with Google place_id, reviews.csv, and an offline Google Maps helper dashboard',
+      'Single Go binary, no runtime dependencies',
+    ],
+    docs: [
+      ['Commands', '/COMMANDS'],
+      ['JSON Schema', '/JSON_SCHEMA'],
+      ['CLI Safety', '/docs/agents/cli-safety'],
+    ],
+  },
+  {
     slug: 'tg-drive',
     name: 'tg-drive',
     description: 'Turn a Telegram channel into a recoverable, scriptable file tree.',

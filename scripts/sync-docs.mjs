@@ -39,6 +39,10 @@ const PROJECTS = {
     repo: 'qualtrics-cli',
     rootFiles: ROOT_FILES,
   },
+  'beli-cli': {
+    repo: 'beli-cli',
+    rootFiles: ROOT_FILES,
+  },
 }
 
 const sourceArg = process.argv.find((arg) => arg.startsWith('--source='))

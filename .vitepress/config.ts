@@ -239,6 +239,32 @@ const projectSidebars = {
       ],
     },
   ],
+
+  '/beli-cli/': [
+    {
+      text: 'Guide',
+      items: [
+        { text: 'Overview', link: '/beli-cli/' },
+      ],
+    },
+    {
+      text: 'Reference',
+      items: [
+        { text: 'Commands (COMMANDS.md)', link: '/beli-cli/COMMANDS' },
+        { text: 'JSON Schema (JSON_SCHEMA.md)', link: '/beli-cli/JSON_SCHEMA' },
+      ],
+    },
+    {
+      text: 'Agents',
+      collapsed: true,
+      items: [
+        { text: 'CLI Safety', link: '/beli-cli/docs/agents/cli-safety' },
+        { text: 'Engineering', link: '/beli-cli/docs/agents/engineering' },
+        { text: 'Testing', link: '/beli-cli/docs/agents/testing' },
+        { text: 'Workflow', link: '/beli-cli/docs/agents/workflow' },
+      ],
+    },
+  ],
 }
 
 const siteUrl = 'https://app.blahaj.uk'

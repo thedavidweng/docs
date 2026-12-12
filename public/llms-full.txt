@@ -47,6 +47,15 @@ Agent-friendly CLI for Qualtrics XM Platform & offline survey compiler.
 - Offline QSF: compile Markdown survey specs to .qsf without API credentials
 - Safety: --read-only, --dry-run, --confirm gates
 
+### beli-cli
+Local, agent-friendly command-line tool for Beli: search, rank, manage lists, export reviews and photos, and migrate to Google Maps.
+- Docs: https://app.blahaj.uk/beli-cli/
+- GitHub: https://github.com/thedavidweng/beli-cli
+- Authentication: beli auth login (Bitwarden CLI item, email/password, or refresh token)
+- JSON output: --json and --pretty, standardized JSON envelope
+- Safety: --read-only, --dry-run, --confirm gates on remote writes; local JSONL mutation audit log
+- Key commands: search, place, rankings list, bookmarks add, notes set, export, gmaps assist, api
+
 ### money
 Local-first, self-hostable personal finance backend for AI agents and power users.
 - Docs: https://app.blahaj.uk/money/
@@ -270,6 +279,11 @@ A native system language switcher for Switch 2 consoles running kaiHEN. Inspect 
 - Commands: https://app.blahaj.uk/qualtrics-cli/COMMANDS
 - JSON Schema: https://app.blahaj.uk/qualtrics-cli/JSON_SCHEMA
 - Context: https://app.blahaj.uk/qualtrics-cli/CONTEXT
+
+### beli-cli
+- Overview: https://app.blahaj.uk/beli-cli/
+- Commands: https://app.blahaj.uk/beli-cli/COMMANDS
+- JSON Schema: https://app.blahaj.uk/beli-cli/JSON_SCHEMA
 
 ### tg-drive
 - Site: https://tg-drive.blahaj.uk/
