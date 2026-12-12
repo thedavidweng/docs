@@ -13,6 +13,7 @@ Published at **https://app.blahaj.uk/**
 | [monarchmoney-cli](https://github.com/thedavidweng/monarchmoney-cli) | Monarch Money CLI |
 | [flickr-cli](https://github.com/thedavidweng/flickr-cli) | Flickr CLI |
 | [qualtrics-cli](https://github.com/thedavidweng/qualtrics-cli) | Qualtrics XM & Offline Survey Compiler CLI |
+| [beli-cli](https://github.com/thedavidweng/beli-cli) | Beli CLI |
 | [money](https://github.com/thedavidweng/money) | Personal finance backend — [docs on unified site](https://app.blahaj.uk/money/) (Astro landing at [thedavidweng.github.io/money](https://thedavidweng.github.io/money/) still active during migration) |
 
 The hub also links to desktop apps with their own landing pages: [OpenKara](https://openkara.blahaj.uk/), [Sukiru](https://sukiru.blahaj.uk/), [Apple Say](https://apple-say.blahaj.uk/), [SDF Flash GUI](https://sdf-flash-gui.blahaj.uk/), [tg-drive](https://tg-drive.blahaj.uk/), [Vapourfly](https://vapourfly.blahaj.uk/), [OpenLoop](https://openloop.blahaj.uk/), and [Rainforest](https://rainforest.blahaj.uk/). [DeckPad](https://deckpad.blahaj.uk/) is a Decky Loader plugin that turns a Steam Deck into a Bluetooth controller. [ADP Shifts](https://adp-shifts.blahaj.uk/) is a browser extension that copies an ADP Workforce Now schedule into Google Calendar. The hub also lists Switch 2 projects that link to their GitHub repositories: [Warthog for Switch 2](https://github.com/thedavidweng/warthog-switch2), [KaiBench](https://github.com/thedavidweng/KaiBench), [wiliwili-plus](https://github.com/thedavidweng/wiliwili-plus), [KaiUpdater](https://github.com/thedavidweng/KaiUpdater), and [KaiLocale](https://github.com/thedavidweng/kailocale).
@@ -33,7 +34,7 @@ Documentation is synced from each CLI repository's `docs/` directory (not hand-w
 ```bash
 # Clone or update CLI repos (example)
 mkdir -p /tmp/cli-docs-sync
-for repo in canvas-cli zenodo-cli monarchmoney-cli flickr-cli qualtrics-cli money; do
+for repo in canvas-cli zenodo-cli monarchmoney-cli flickr-cli qualtrics-cli beli-cli money; do
   gh repo clone thedavidweng/$repo /tmp/cli-docs-sync/$repo -- --depth=1
 done
 
